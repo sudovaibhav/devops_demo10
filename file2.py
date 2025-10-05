@@ -1,1 +1,1 @@
-print("i am file2.py")
+print("i am file2.py, also a python")
